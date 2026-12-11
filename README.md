@@ -40,19 +40,6 @@ flowchart LR
 
 ---
 
-### 🗺️ Minha trilha de 6 meses
-
-| Mês | Foco | Projeto | Status |
-| :-- | :-- | :-- | :-- |
-| 1 | SQL do zero | Perguntas de negócio sobre o Telco Churn | 🔄 Em andamento |
-| 2 | Python, Git e terminal | Mini projeto com a API do dados.gov.br | ⬜ |
-| 3 | Postgres, Docker, modelagem e data warehouse | Detector de fraude no Pix (PaySim) | ⬜ |
-| 4 | Orquestração e dbt | Auditoria de dados do NYC Taxi | ⬜ |
-| 5 | Nuvem e Spark | Mini Autopilot (PySpark e Parquet) | ⬜ |
-| 6 | Projeto final, portfólio e vagas | Pipeline de ponta a ponta | ⬜ |
-
----
-
 ### 🛠️ Stack & Ferramentas
 
 **Estudando agora**
